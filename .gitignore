@@ -1,0 +1,20 @@
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# API keys and secrets
+.env
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+
+# ChromaDB database
+chroma_db/
+
+# Generated files
+*.log
