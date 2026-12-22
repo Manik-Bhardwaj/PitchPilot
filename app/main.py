@@ -1,4 +1,5 @@
 import streamlit as st
+import traceback
 from langchain_community.document_loaders import WebBaseLoader
 
 from chains import Chain
@@ -24,6 +25,7 @@ def create_streamlit_app(llm, portfolio, clean_text):
                 st.code(email, language='markdown')
         except Exception as e:
             st.error(f"An Error Occurred: {e}")
+            traceback.print_exc()
 
 
 if __name__ == "__main__":

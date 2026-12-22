@@ -14,7 +14,7 @@ env/
 .vscode/
 
 # ChromaDB database
-chroma_db/
+vectorstore/
 
 # Generated files
 *.log
